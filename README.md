@@ -1,36 +1,36 @@
 # Momodu Imonitie Victor
-### Cybersecurity Engineer · AI Solutions Developer · Full-Stack Builder
+### Cybersecurity Engineer · AI Solutions Developer · Software Engineer
 
-I work at the intersection of **cybersecurity, AI engineering and software development**—turning business and operational requirements into secure, practical technology solutions.
+I work across **cybersecurity, AI engineering and software development**, translating business and operational requirements into secure, practical technology solutions.
 
-My approach is business-first and technology-agnostic: understand the problem, choose an appropriate architecture and stack, then build, integrate, test and improve the solution with security considered throughout.
+My approach is business-first and technology-agnostic: understand the problem, define the requirements, select an appropriate architecture and technology stack, then build, integrate, test and improve the solution with security considered throughout.
 
-## What I work on
+## Areas of focus
 
 - **Cybersecurity:** security engineering, vulnerability assessment, security testing, vulnerability management, infrastructure and Active Directory security, risk management, hardening and security consulting.
 - **AI engineering:** LLM integrations, AI-enabled applications, agent workflows, API integrations, proof-of-concepts and practical automation.
 - **Software engineering:** web applications, full-stack development, solution architecture, integrations and deployment.
 - **Technology consulting:** translating business needs into technical designs, delivery plans and maintainable solutions.
 
-## Selected work
+## Selected projects
 
-### [x86HunterPro_Claude — Scope-first security assessment toolkit](https://github.com/x86h4ck3r/x86HunterPro_Claude-Overview)
-A Claude Code toolkit combining OWASP-informed workflows, reusable commands and agents, assessment scripts and finding-validation guidance. The repository is currently private. **Educational and authorised use only.**
+### [x86HunterPro_Claude — Public project overview](https://github.com/x86h4ck3r/x86HunterPro_Claude-Overview)
+A privately maintained Claude Code security-assessment toolkit informed by OWASP methodology. It explores scope-first workflows, AI-assisted assessment processes and evidence-led finding validation. **The implementation repository remains private; this public repository contains portfolio documentation only.** Educational and authorised use only.
 
-### [NSP DIGITAL — Independent demonstration](https://nsp-digital.vercel.app/)
-A concept demonstration exploring a national gateway and reusable state-level digital service architecture. The public demo uses synthetic data and is **not an official government or police service**.
+### [NSP DIGITAL — Independent concept demonstration](https://nsp-digital.vercel.app/)
+A concept demonstration exploring a national gateway and reusable state-level digital-service architecture. The public demo uses synthetic data and is **not an official government or police service**.
 
 ### [STRIXX Verification Portal — Demonstration](https://x86h4ck3r-strixx-verification-porta.vercel.app/)
-A verification-portal application concept.
+A verification-portal application concept demonstrating work in digital service design and application development.
 
 ### [OpenVPN Downgrade Research](https://github.com/x86h4ck3r/openvpn_downgrade)
-A security research repository. Use only in authorised lab environments and with systems you own or have explicit permission to test.
+A security-research repository focused on VPN security behaviour. Intended for controlled lab research and authorised testing only.
 
 ## Technical interests
 
 Cybersecurity engineering · VAPT · Vulnerability management · Application and infrastructure security · Active Directory security · Cloud security · LLM applications · AI agents · API integration · Python · JavaScript/TypeScript · React · Next.js · Firebase · Bash · PowerShell
 
-## How I approach engineering
+## Engineering approach
 
 1. Understand the business context and the people using the solution.
 2. Define requirements, risks and success criteria.
@@ -46,4 +46,4 @@ I'm interested in opportunities and collaborations across cybersecurity, AI-enab
 
 ---
 
-*Security research and demonstrations are intended for lawful, authorised use. Project demonstrations are not endorsements or representations of affiliation with any public institution unless explicitly stated.*
+*Security research and demonstrations are intended for lawful, authorised use. Independent concept demonstrations do not represent endorsement by, or affiliation with, any public institution.*
