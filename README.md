@@ -14,7 +14,7 @@ My approach is business-first and technology-agnostic: understand the problem, c
 
 ## Selected work
 
-### [x86HunterPro_Claude — Scope-first security assessment toolkit](https://github.com/x86h4ck3r/x86HunterPro_Claude)
+### [x86HunterPro_Claude — Scope-first security assessment toolkit](https://github.com/x86h4ck3r/x86HunterPro_Claude-Overview)
 A Claude Code toolkit combining OWASP-informed workflows, reusable commands and agents, assessment scripts and finding-validation guidance. The repository is currently private. **Educational and authorised use only.**
 
 ### [NSP DIGITAL — Independent demonstration](https://nsp-digital.vercel.app/)
